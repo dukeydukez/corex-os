@@ -1,0 +1,26 @@
+{
+  "name": "corex-os",
+  "version": "1.0.0",
+  "description": "Corex OS CLI — Install and manage Corex skill packs for Claude Code",
+  "type": "module",
+  "bin": {
+    "corex-os": "./bin/corex-os.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "corex",
+    "skills",
+    "agents",
+    "cli"
+  ],
+  "author": "Corex Creative Inc.",
+  "license": "UNLICENSED",
+  "private": true
+}

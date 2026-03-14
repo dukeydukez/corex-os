@@ -1,0 +1,38 @@
+{
+  "name": "free",
+  "displayName": "Corex OS Starter Kit",
+  "version": "1.0.0",
+  "description": "Foundational skills for brainstorming, copywriting, editing, and development workflow. Everything you need to see what Corex OS can do.",
+  "price": 0,
+  "tier": "free",
+  "skills": [
+    { "name": "brainstorming", "path": "skills/brainstorming/" },
+    { "name": "canadian-english", "path": "skills/canadian-english/" },
+    { "name": "claude-api", "path": "skills/claude-api/" },
+    { "name": "copy-editing", "path": "skills/copy-editing/" },
+    { "name": "copywriting", "path": "skills/copywriting/" },
+    { "name": "tailwind", "path": "skills/tailwind/" }
+  ],
+  "agents": [
+    { "name": "gsd-planner", "path": "agents/gsd-planner.md" },
+    { "name": "gsd-verifier", "path": "agents/gsd-verifier.md" },
+    { "name": "gsd-debugger", "path": "agents/gsd-debugger.md" }
+  ],
+  "rules": [
+    { "name": "coding-style", "path": "rules/coding-style.md" },
+    { "name": "security", "path": "rules/security.md" },
+    { "name": "testing", "path": "rules/testing.md" },
+    { "name": "performance", "path": "rules/performance.md" },
+    { "name": "patterns", "path": "rules/patterns.md" },
+    { "name": "development-workflow", "path": "rules/development-workflow.md" },
+    { "name": "agents", "path": "rules/agents.md" },
+    { "name": "hooks", "path": "rules/hooks.md" },
+    { "name": "git-workflow", "path": "rules/git-workflow.md" },
+    { "name": "human-voice", "path": "rules/human-voice.md" }
+  ],
+  "mcpConnectors": [],
+  "claudeMdTemplate": "templates/free-claude.md",
+  "requiredPacks": [],
+  "recommendedPacks": ["agency-ops", "content-engine"],
+  "minClaudeCodeVersion": "1.0.0"
+}
